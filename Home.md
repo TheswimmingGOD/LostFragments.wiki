@@ -1,6 +1,6 @@
 # Lost Fragments Wiki
 
-Lost Fragments is a Fabric mod for Minecraft 26.1.2 by **tsg0d**. Its main mechanic is amethyst infusion: ordinary equipment and utility items keep their original identity and statistics but gain new abilities.
+Lost Fragments is a Fabric mod for Minecraft 26.2 by **tsg0d**. Its main mechanic is amethyst infusion: ordinary equipment and utility items keep their original identity and statistics but gain new abilities.
 
 ## Quick start
 
